@@ -67,3 +67,9 @@ for your licence and configuration.
 - **Hold / rollback trigger:** Consent conflict unresolved or parallel-run counts diverge. Custom action stays as rollback until reconciliation is exact.
 
 Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
+
+## Resume skill mapping
+
+SFMC-to-AJO/AEP migration: audience/journey/personalization mapping into XDM attributes, AJO fragments and Handlebars, suppression/fatigue parity, encrypted REST custom actions, and CJA parity tagging — the resume's migration and migration-tooling work, modelled synthetically.
+
+No client name or client data is published here; examples are synthetic and labelled.
