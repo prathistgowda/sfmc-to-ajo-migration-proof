@@ -57,3 +57,13 @@ for your licence and configuration.
 
 - Article: [Your AJO Journey Sends Through SFMC. Moving the Sendoff Native Is the Real Migration.](https://medium.com/@prathist/your-ajo-journey-sends-through-sfmc-moving-the-sendoff-native-is-the-real-migration-51d018bd5c8e) — manual playbook without a tool + with-tool workflow
 - Portfolio: [prathistgowda.github.io](https://prathistgowda.github.io/) — what was done, decisions, proof
+
+
+## Expert decision brief
+
+- **Decision:** Cut over journey-by-journey or hold — the sendoff is the migration.
+- **Failure seam:** Journeys run in AJO while rendering, suppression truth, bounce feedback, and measurement still live in SFMC behind a custom action.
+- **Proof to demand:** Payload-contract inventory; template rules extracted to native homes; consent/suppression reconciled by reason before volume; parallel-run counts matched identity, eligibility, and in-flight disposition.
+- **Hold / rollback trigger:** Consent conflict unresolved or parallel-run counts diverge. Custom action stays as rollback until reconciliation is exact.
+
+Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
