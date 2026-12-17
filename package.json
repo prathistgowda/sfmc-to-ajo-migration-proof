@@ -1,0 +1,20 @@
+{
+  "description": "Deterministic reconciliation proof engine for migrating an AJO custom-action SFMC email sendoff to native AJO. Synthetic data only.",
+  "name": "sfmc-to-ajo-migration-proof",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Prathist Gowda Ashwath Narayana",
+  "keywords": [
+    "adobe-journey-optimizer",
+    "adobe-experience-platform",
+    "salesforce-marketing-cloud",
+    "migration",
+    "reconciliation",
+    "consent",
+    "identity-resolution"
+  ]
+}
