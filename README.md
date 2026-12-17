@@ -1,5 +1,7 @@
 # SFMC → Native AJO Sendoff Reconciliation
 
+**Project context:** Credit One Bank · Aug 2024–Nov 2026. Company named as project context only; synthetic rebuild, no bank data, code, confidential details or official endorsement.
+
 Deterministic proof engine for migrating an AJO custom-action email sendoff
 (into Salesforce Marketing Cloud) to native AJO email.
 
@@ -72,4 +74,4 @@ Synthetic, deterministic proof only — verify product behaviour against current
 
 SFMC-to-AJO/AEP migration: audience/journey/personalization mapping into XDM attributes, AJO fragments and Handlebars, suppression/fatigue parity, encrypted REST custom actions, and CJA parity tagging — the resume's migration and migration-tooling work, modelled synthetically.
 
-No client name or client data is published here; examples are synthetic and labelled.
+Credit One Bank is named as project context only; no client data is published here, examples are synthetic and labelled.
